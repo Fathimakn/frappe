@@ -87,6 +87,8 @@ services:
       test: mysqladmin ping -h localhost --password=admin
       interval: 1s
       retries: 20
+    ports:
+      - "3307:3306"   
     deploy:
       restart_policy:
         condition: on-failure
